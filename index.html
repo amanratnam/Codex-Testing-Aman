@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shilpa Yoga Space</title>
+    <meta
+      name="description"
+      content="Portfolio website for Shilpa, a Registered Yoga Teacher (RYT), certified in Vinyasa Yoga 500 Hours TTS."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <div class="brand">Shilpa Yoga Space</div>
+        <a class="button button-outline" href="#contact">Book a Session</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero parallax-root" id="home">
+        <span class="orb orb-1 parallax-layer" data-speed="10"></span>
+        <span class="orb orb-2 parallax-layer" data-speed="18"></span>
+        <div class="container hero-grid">
+          <div class="hero-content parallax-layer" data-speed="7">
+            <p class="eyebrow" id="hero-subtitle"></p>
+            <h1 id="hero-title"></h1>
+            <p class="hero-description" id="hero-description"></p>
+            <div class="hero-cta-group">
+              <a id="hero-cta" class="button" href="#contact"></a>
+              <a class="button button-outline" href="#about">Learn More</a>
+            </div>
+          </div>
+          <div class="hero-image-wrap parallax-layer" data-speed="14">
+            <img id="hero-image" alt="Shilpa yoga pose" />
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container about-grid">
+          <div>
+            <p class="eyebrow">About</p>
+            <h2 id="about-heading"></h2>
+          </div>
+          <p class="section-copy" id="about-text"></p>
+        </div>
+      </section>
+
+      <section class="section section-soft">
+        <div class="container">
+          <p class="eyebrow center">Signature Services</p>
+          <h2 class="center">Different Ways to Practice with Shilpa</h2>
+          <div class="cards" id="services-list"></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <p class="eyebrow center">Programs</p>
+          <h2 class="center">Longer Pathways for Lasting Results</h2>
+          <div class="program-list" id="programs-list"></div>
+        </div>
+      </section>
+
+      <section class="section section-soft testimonials-section">
+        <div class="container">
+          <div class="testimonials-head">
+            <div>
+              <p class="eyebrow">Testimonials</p>
+              <h2>Client Voices & Transformations</h2>
+            </div>
+            <p class="section-copy">A creative wall of feedback from students across private classes, online coaching, and corporate wellness sessions.</p>
+          </div>
+          <div class="testimonials-creative" id="testimonials-list"></div>
+        </div>
+      </section>
+
+      <section id="contact" class="section section-accent">
+        <div class="container contact-grid">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2 id="contact-heading"></h2>
+            <p class="section-copy" id="contact-text"></p>
+          </div>
+          <div class="contact-card">
+            <p><strong>Email:</strong> <a id="contact-email" href="#"></a></p>
+            <p><strong>Phone:</strong> <a id="contact-phone" href="#"></a></p>
+            <p><strong>Location:</strong> <span id="contact-location"></span></p>
+            <a id="contact-button" class="button" href="#">Enquire Now</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <p id="footer-text"></p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
